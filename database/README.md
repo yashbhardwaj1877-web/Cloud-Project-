@@ -1,0 +1,1 @@
+Run `schema.sql` in your Neon SQL Editor once before saving scenarios.
